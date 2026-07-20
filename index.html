@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Grad Week</title>
+
+<!-- installable app / iOS home screen -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Grad Week">
+<meta name="theme-color" content="#a8324f">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a8324f'/%3E%3Cpath d='M16 5l2.2 8.8L27 16l-8.8 2.2L16 27l-2.2-8.8L5 16l8.8-2.2z' fill='%23d6af6e'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Nunito:wght@400;500;600;700;800&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#3f2233;--ink-soft:#7a5c6a;--base:#fbeef0;--paper:#ffffff;
+    --gold:#c08a3e;--wine:#a8324f;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:"Nunito",system-ui,sans-serif;color:var(--ink);
+    font-size:17px;line-height:1.55;
+    background:
+      radial-gradient(1200px 600px at 15% -10%, #fce4ec 0%, transparent 55%),
+      radial-gradient(1000px 700px at 110% 10%, #f6e7cf 0%, transparent 50%),
+      var(--base);
+    min-height:100vh;-webkit-font-smoothing:antialiased;
+    padding-top:env(safe-area-inset-top);
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:26px 18px 70px;}
+  .eyebrow{font-family:"Parisienne",cursive;font-size:26px;color:var(--wine);line-height:1;margin:0 0 2px;}
+  h1{font-family:"Fraunces",serif;font-weight:600;font-size:44px;line-height:1.02;letter-spacing:-0.5px;margin:0 0 6px;color:var(--ink);}
+  h1 .glow{color:var(--wine);font-style:italic;}
+  .tagline{color:var(--ink-soft);font-size:16px;font-weight:600;margin:0 0 20px;}
+  .tagline b{color:var(--wine);}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;}
+  .pill{font-family:"Nunito";font-weight:800;font-size:14.5px;border:none;cursor:pointer;border-radius:999px;padding:9px 16px;color:var(--ink-soft);background:rgba(255,255,255,0.7);box-shadow:0 1px 0 rgba(120,60,80,0.06);transition:transform .15s ease,background .15s ease,color .15s ease,box-shadow .15s ease;}
+  .pill:hover{transform:translateY(-2px);}
+  .pill.active{color:#fff;background:var(--acc,#a8324f);box-shadow:0 6px 16px -6px var(--acc,#a8324f);}
+  .panel{display:none;animation:flip .4s cubic-bezier(.2,.8,.2,1);}
+  .panel.show{display:block;}
+  @keyframes flip{from{opacity:0;transform:translateY(14px) rotateX(4deg);}to{opacity:1;transform:none;}}
+  .card{background:var(--paper);border-radius:22px;padding:26px 24px 22px;box-shadow:0 20px 50px -28px rgba(90,30,60,0.4),0 2px 0 rgba(255,255,255,0.6) inset;position:relative;overflow:hidden;}
+  .card::before{content:"";position:absolute;left:0;top:0;right:0;height:7px;background:linear-gradient(90deg,var(--acc,#a8324f),var(--acc-soft,#e7cfa0));}
+  .dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:4px;}
+  .dname{font-family:"Fraunces",serif;font-weight:600;font-size:34px;line-height:1;color:var(--acc,#a8324f);margin:8px 0 0;}
+  .dsub{font-weight:700;color:var(--ink-soft);font-size:15px;margin:6px 0 0;}
+  .ring{width:70px;height:70px;flex:none;position:relative;}
+  .ring svg{transform:rotate(-90deg);}
+  .ring .bg{stroke:var(--acc-tint,#f4dfe4);}
+  .ring .fg{stroke:var(--acc,#a8324f);stroke-linecap:round;transition:stroke-dashoffset .5s ease;}
+  .ring .txt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-weight:600;font-size:15px;color:var(--acc,#a8324f);}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,var(--acc-tint,#f0d8de),transparent);margin:16px 0 6px;}
+  ul.tasks{list-style:none;margin:0;padding:0;}
+  li.task{display:flex;gap:13px;align-items:flex-start;padding:12px 12px 12px 14px;border-radius:14px;margin:6px 0;cursor:pointer;border-left:5px solid var(--cat);background:var(--cat-tint);transition:background .15s ease,transform .12s ease,opacity .2s ease;}
+  li.task:hover{transform:translateX(3px);}
+  li.task .check{width:26px;height:26px;flex:none;border-radius:50%;border:2.5px solid var(--cat);background:transparent;margin-top:1px;display:flex;align-items:center;justify-content:center;transition:all .18s ease;}
+  li.task .check svg{width:15px;height:15px;opacity:0;transform:scale(.5);transition:all .18s ease;}
+  li.task.done .check{background:var(--cat);}
+  li.task.done .check svg{opacity:1;transform:scale(1);}
+  li.task.done .body{opacity:.45;text-decoration:line-through;text-decoration-color:var(--cat);}
+  .body{flex:1;}
+  .time{font-family:"Fraunces",serif;font-weight:600;font-size:15px;color:var(--cat-ink);}
+  .what{font-size:16.5px;font-weight:600;margin-top:1px;}
+  .what .soft{color:var(--ink-soft);font-weight:600;font-style:italic;}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;text-transform:lowercase;letter-spacing:.3px;padding:2px 9px;border-radius:999px;color:var(--cat-ink);background:#fff;border:1.5px solid var(--cat);margin-left:2px;white-space:nowrap;vertical-align:middle;}
+  .out{--cat:#c85a2b;--cat-ink:#a2441c;--cat-tint:#fdf0e7;}
+  .work{--cat:#4f7392;--cat-ink:#3a536b;--cat-tint:#eef3f8;}
+  .home{--cat:#8a7d55;--cat-ink:#6f6340;--cat-tint:#f7f3e8;}
+  .dl{--cat:#b8203c;--cat-ink:#8f0f28;--cat-tint:#fdebef;}
+  .flipnav{display:flex;justify-content:space-between;margin-top:18px;gap:12px;}
+  .flipbtn{font-family:"Nunito";font-weight:800;font-size:15px;cursor:pointer;border:none;border-radius:14px;padding:12px 20px;color:var(--acc,#a8324f);background:rgba(255,255,255,0.85);box-shadow:0 8px 20px -12px rgba(90,30,60,.5);transition:transform .12s ease;}
+  .flipbtn:hover{transform:translateY(-2px);}
+  .flipbtn:disabled{opacity:.35;cursor:default;transform:none;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:620px){.two{grid-template-columns:1fr;}h1{font-size:36px;}body{font-size:16px;}}
+  .mini{background:var(--paper);border-radius:18px;padding:20px 20px 16px;box-shadow:0 16px 40px -26px rgba(90,30,60,.38);position:relative;overflow:hidden;}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--bar,#a8324f);}
+  .mini h3{font-family:"Fraunces",serif;font-weight:600;font-size:20px;margin:0 0 10px;color:var(--bar,#a8324f);}
+  .mini ul{list-style:none;margin:0;padding:0;}
+  .mini li{padding:7px 0;border-top:1px solid #f3e6ea;font-size:15.5px;font-weight:600;}
+  .mini li:first-child{border-top:none;}
+  .mini li b{color:var(--ink);}
+  .mini li .when{color:var(--wine);font-weight:800;}
+  .stack{display:flex;flex-direction:column;gap:16px;}
+  .foot{text-align:center;color:var(--ink-soft);font-size:13.5px;margin-top:26px;font-weight:600;}
+  .foot b{color:var(--wine);}
+  .reset{background:none;border:none;color:var(--ink-soft);font-family:"Nunito";font-weight:800;font-size:13px;cursor:pointer;text-decoration:underline;margin-top:6px;}
+  canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:50;}
+  @media (prefers-reduced-motion: reduce){.panel{animation:none;}li.task,.pill,.flipbtn{transition:none;}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="wrap">
+  <p class="eyebrow">let's get you to Saturday</p>
+  <h1>Grad <span class="glow">Week</span></h1>
+  <p class="tagline">Sunday night to Saturday, July 25 &nbsp;&middot;&nbsp; party at <b>4:30 PM</b> &nbsp;&middot;&nbsp; you + Ro</p>
+  <nav id="nav"></nav>
+  <div id="stage"></div>
+  <p class="foot">tap anything to check it off &middot; it saves on this phone ✨<br>
+    <button class="reset" id="reset">reset the week</button>
+  </p>
+</div>
+<script>
+const CAT={out:{chip:"out",icon:"🚗"},work:{chip:"work",icon:"💻"},home:{chip:"home",icon:"🏠"},dl:{chip:"time",icon:"⏰"}};
+const DAYS=[
+  {key:"over",label:"Overview",acc:"#a8324f",accSoft:"#e7cfa0",tint:"#f6dbe1",type:"overview"},
+  {key:"sun",label:"Sun",acc:"#7f9068",accSoft:"#cdd8b8",tint:"#e9efdf",name:"Sunday",sub:"tonight &middot; prep night",type:"day",tasks:[
+    {t:"Evening",c:"home",x:"<b>Dermaplaning</b> (DIY, dry brow razor). <span class='soft'>Skip the mask tonight so it settles all week.</span>"},
+    {t:"Evening",c:"home",x:"Drink <b>lots of water</b> for Certo prep. Cleanse only tonight."},
+    {t:"Evening",c:"out",x:"Order <b>mom's glasses</b> (LensCrafters, black frames, 2 day delivery)."},
+    {t:"9 to 2am",c:"work",x:"<b>Work prep, 4 to 5 hrs</b>: refresh runbooks, AWS basics, Jira."},
+    {t:"Before bed",c:"out",x:"<b>Text Repay contact</b>: out sick (asthma flare), need a beat. 14 day window, start Aug 3."},
+  ]},
+  {key:"mon",label:"Mon",acc:"#c58a3b",accSoft:"#ecd3a2",tint:"#f6e9d1",name:"Monday",sub:"hair + Certo round 1 &middot; wake 7:00",type:"day",tasks:[
+    {t:"7:00",c:"home",x:"Wake, shower, wash hair."},
+    {t:"~8:00",c:"home",x:"Bear arrives. <b>Certo dose 1</b> + Gatorade."},
+    {t:"~8:30",c:"home",x:"<b>Dye your own hair</b> <span class='soft'>(the color everything else matches to).</span>"},
+    {t:"10 to 11",c:"work",x:"Meeting."},
+    {t:"11:00",c:"home",x:"<b>Certo dose 2.</b>"},
+    {t:"11:30 to 12",c:"work",x:"Daily standup."},
+    {t:"12:00",c:"home",x:"<b>Strand test the bundles</b>, see how they take and rinse. <span class='soft'>Results ~12:45.</span>"},
+    {t:"1 to 2",c:"home",x:"<b>Dye the clip ins to match</b>, only if the strand test looks right."},
+    {t:"2:00",c:"home",x:"<b>Certo dose 3</b> (take right before the 1 on 1)."},
+    {t:"2 to 2:30",c:"work",x:"<b>1 on 1 with Mark.</b>"},
+    {t:"~3:00",c:"home",x:"<b>Self test.</b>"},
+    {t:"3 to 3:30",c:"dl",x:"<b>Backup window:</b> if the strand test failed, return bundles or order raw hair."},
+    {t:"Daytime",c:"home",x:"Build dresser with Bear (flexible)."},
+    {t:"Evening",c:"out",x:"<b>Pick fits with Ro.</b> Order <b>shoes</b>, <b>bra + socks + sticky covers</b>, pick a <b>backup dress</b>, organize dresser (~1 hr)."},
+    {t:"Anytime",c:"out",x:"<b>Email Abigail:</b> cancel Topgolf + PTO notice."},
+    {t:"Night",c:"home",x:"Ponytail + gel for the week. Skincare (azelaic + mask start tonight)."},
+  ]},
+  {key:"tue",label:"Tue",acc:"#b06a3a",accSoft:"#e6c3a0",tint:"#f5e2d3",name:"Tuesday",sub:"Richmond run + Certo round 2",type:"day",tasks:[
+    {t:"Before 8",c:"home",x:"<b>Certo dose.</b> Vitamin B12 for color."},
+    {t:"~8 to 8:30",c:"out",x:"<b>Leave for Richmond</b> (Bear drives, ~2 hrs each way)."},
+    {t:"On the drive",c:"out",x:"<b>Background check form</b> (15 min)."},
+    {t:"10 to 11",c:"work",x:"Meeting, audio from the car."},
+    {t:"11:30 to 12",c:"work",x:"Standup from the car."},
+    {t:"Midday",c:"out",x:"<b>Pick up cap and gown</b>, drive back, home early afternoon."},
+    {t:"Tue, all day",c:"dl",x:"<b>Dress arrives</b> (morning to evening)."},
+    {t:"Evening",c:"home",x:"<b>Try dress + Shape LX shapewear.</b> Confirm the shoes still work. <span class='soft'>Medium shapewear runs small at the bust, check the fit.</span>"},
+    {t:"Anytime",c:"out",x:"Confirm ClassPass credit costs (Thu massage + pedi) <b>before</b> buying a plan."},
+    {t:"Night",c:"home",x:"Skincare (azelaic + mask)."},
+  ]},
+  {key:"wed",label:"Wed",acc:"#7a3b52",accSoft:"#d9b4c2",tint:"#efdde4",name:"Wednesday",sub:"drug test + spa day + Moroccan 1",type:"day",tasks:[
+    {t:"9 to 2",c:"dl",x:"<b>DRUG TEST</b>, LabCorp or Quest, Alexandria. Go ~9:30 (before standup) or right after. <b>Lab closes 3, don't drift past 2.</b>"},
+    {t:"11:30 to 12",c:"work",x:"Standup."},
+    {t:"~2:30 to 4",c:"out",x:"<b>Lymphatic drainage</b>, Blissful, Fairfax (75 min, ~48 credits)."},
+    {t:"After 4:30",c:"out",x:"<b>Pedicure, you + Ro</b> (Ro free after her 7 to 2 hair). Nail spot still to pick."},
+    {t:"After 4:30",c:"home",x:"<b>Ro's manicure</b>, salon or DIY at home (Amazon gems + clear coat, ~20 min)."},
+    {t:"~7 to 8:30",c:"home",x:"<b>Moroccan bath 1.</b>"},
+    {t:"Note",c:"home",x:"Uncle from Portland may visit. Skincare at night."},
+  ]},
+  {key:"thu",label:"Thu",acc:"#4f7392",accSoft:"#b6c9d9",tint:"#e3ecf3",name:"Thursday",sub:"massage + Moroccan 2 &middot; home by 5:30",type:"day",tasks:[
+    {t:"Daytime",c:"work",x:"<b>Work from Bear's house</b> (guests are at your place)."},
+    {t:"11:30 to 12",c:"work",x:"Standup."},
+    {t:"1 to 1:30",c:"work",x:"Meeting."},
+    {t:"~2:30 to 4",c:"out",x:"<b>Deep tissue massage</b>, Blissful, Fairfax (90 min). Start ~2:30 to 3 to be <b>home by 5:30</b>."},
+    {t:"Evening",c:"home",x:"<b>Moroccan bath 2, the LAST one</b> (none after, silk press tomorrow)."},
+    {t:"Floater",c:"out",x:"Bloomies: <b>Amy's earrings</b> (says pickup 7/23), today or Fri."},
+    {t:"Floater",c:"out",x:"<b>Henna</b> if you see Fariha today (otherwise Fri)."},
+    {t:"Note",c:"home",x:"Guests arriving. Skincare at night."},
+  ]},
+  {key:"fri",label:"Fri",acc:"#4d7d63",accSoft:"#b3d0bf",tint:"#e0efe6",name:"Friday",sub:"OFF &middot; shopping + hair + henna &middot; wake 7:30",type:"day",tasks:[
+    {t:"Morning",c:"out",x:"<b>Homeaglow cleaning</b> for mom (~2 hrs), quietly booked."},
+    {t:"Till 1:40",c:"out",x:"<b>Shopping with Kirubel</b> in Arlington (he works Pentagon at 3)."},
+    {t:"After",c:"out",x:"<b>Henna</b> at Fariha's."},
+    {t:"Aft / eve",c:"out",x:"<b>Silk press</b>, Ethiopian salon (preferred) or cousin: wash, blow dry, press. Clips matched at home by cousin."},
+    {t:"Floater",c:"out",x:"Bloomies pickups (yours + Amy's) if not done yet."},
+    {t:"Night",c:"home",x:"Gentle skincare. <b>Keep steam away from pressed hair.</b>"},
+  ]},
+  {key:"sat",label:"Sat",acc:"#a8324f",accSoft:"#e7b8c4",tint:"#f6dbe1",name:"Saturday",sub:"PARTY 4:30 PM &middot; wake 7:30",type:"day",tasks:[
+    {t:"Morning",c:"home",x:"Makeup, dress, shoes, jewelry, hair, henna. Final check."},
+    {t:"Before 4:30",c:"out",x:"<b>Get ready and pre game</b> with Fariha, Kirubel, Liya, Bear (maybe Amy). Change somewhere."},
+    {t:"Before walk in",c:"home",x:"4 to 6 shots of Malibu."},
+    {t:"4:30",c:"dl",x:"<b>Grand entrance.</b> Photographer confirmed."},
+  ]},
+  {key:"extras",label:"Extras",acc:"#8a6d4f",accSoft:"#dcc5a4",tint:"#efe3d2",type:"extras"},
+];
+
+const stage=document.getElementById('stage'),nav=document.getElementById('nav');
+const state={};
+const LS_KEY='gradweek_v1';
+function loadState(){try{const raw=localStorage.getItem(LS_KEY);if(raw){const o=JSON.parse(raw);for(const k in o)state[k]=new Set(o[k]);}}catch(e){}}
+function saveState(){try{const o={};for(const k in state)o[k]=[...state[k]];localStorage.setItem(LS_KEY,JSON.stringify(o));}catch(e){}}
+loadState();
+
+DAYS.forEach((d,i)=>{const b=document.createElement('button');b.className='pill';b.textContent=d.label;b.style.setProperty('--acc',d.acc);b.onclick=()=>show(i);nav.appendChild(b);});
+
+function ring(pct){const r=30,c=2*Math.PI*r,off=c*(1-pct/100);return `<div class="ring"><svg width="70" height="70" viewBox="0 0 70 70"><circle class="bg" cx="35" cy="35" r="${r}" fill="none" stroke-width="7"></circle><circle class="fg" cx="35" cy="35" r="${r}" fill="none" stroke-width="7" stroke-dasharray="${c}" stroke-dashoffset="${off}"></circle></svg><div class="txt">${pct}%</div></div>`;}
+const CHECK=`<svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+function dayPanel(d,idx){
+  const set=state[d.key]||(state[d.key]=new Set());
+  const total=d.tasks.length,done=set.size,pct=total?Math.round(done/total*100):0;
+  const rows=d.tasks.map((t,ti)=>{const cat=CAT[t.c],isDone=set.has(ti);
+    return `<li class="task ${t.c} ${isDone?'done':''}" data-ti="${ti}"><span class="check">${CHECK}</span><div class="body"><div class="time">${t.t} <span class="chip">${cat.icon} ${cat.chip}</span></div><div class="what">${t.x}</div></div></li>`;}).join('');
+  const prevOK=idx>1,nextOK=idx<DAYS.length-2;
+  return `<div class="card" style="--acc:${d.acc};--acc-soft:${d.accSoft};--acc-tint:${d.tint}"><div class="dhead"><div><div class="dname">${d.name}</div><div class="dsub">${d.sub}</div></div>${ring(pct)}</div><div class="divider"></div><ul class="tasks">${rows}</ul></div><div class="flipnav"><button class="flipbtn" ${prevOK?'':'disabled'} onclick="show(${idx-1})" style="--acc:${d.acc}">‹ prev day</button><button class="flipbtn" ${nextOK?'':'disabled'} onclick="show(${idx+1})" style="--acc:${d.acc}">next day ›</button></div>`;
+}
+function overviewPanel(){
+  const must=[["Drug test at lab (Alexandria)","Wed, walk in 9 to 2"],["Background check form (15 min)","Tue, on the drive"],["Cap and gown pickup in Richmond","Tue"],["Dye hair + strand test bundles","Mon"],["Silk press","Fri"],["Order shoes (Amazon) so they land by Thu","Mon"],["Try dress + shapewear","Tue eve"],["Order bra, socks, sticky covers","Mon"],["Order mom's glasses (2 day)","tonight"],["Email Abigail: cancel Topgolf + PTO","Mon"],["Text Repay contact (out sick)","tonight / Mon"]];
+  const floats=[["Bloomies pickups (yours + Amy's earrings)","before Fri"],["Backup dress that covers shapewear","Mon w/ Bear + Ro"],["Confirm photographer for Saturday","whenever, Wed or Thu is plenty"],["Homeaglow cleaning for mom","Fri AM"],["Check Fariha + Liya on outfits and shoes",""],["Find a good nail spot on ClassPass","Mon w/ Ro"],["Bear's haircut (he plans his own)",""],["Lash lift","probably skip"],["Pick fits Thu to next Thu (guests stay ~a week)",""]];
+  const li=(arr)=>arr.map(([a,b])=>`<li><b>${a}</b>${b?` <span class="when">${b}</span>`:''}</li>`).join('');
+  return `<div class="two"><div class="mini" style="--bar:#a8324f"><h3>Must happen</h3><ul>${li(must)}</ul></div><div class="mini" style="--bar:#c58a3b"><h3>Floaters, fit in anytime</h3><ul>${li(floats)}</ul></div></div>`;
+}
+function extrasPanel(){
+  const cont=["<b>Bear's car:</b> his own car, at yours by 4:00. Mom's car on hot days: picks her up in Crystal City ~3:45, drops Arlington, then to you by 4:00. Keep <b>3:45 to 4:30</b> loose each day.","<b>Certo self test fails Mon:</b> use 3:00 to 3:30 to return bundles or order raw hair. Clip dye scrapped that day.","<b>Handoff pop up meeting</b> (run and maintain) can land any day Mon to Thu. Keep mornings loose, record it if packed. Same for the access meeting + runbook walkthrough.","<b>Dress try on (Tue eve)</b> could change the shoe pick, and returns are tight, so eyeball the dress style carefully when ordering Mon.","<b>ClassPass:</b> booking for Ro may not work under your login, so plan to pay for hers directly. Trial credits likely won't cover spa or nails. About $15 late cancel fee.","<b>Work cram time:</b> you're off Fri + next Mon and Tue. That's the real window to go deep once access lands."];
+  const skin=["<b>AM:</b> Good Morning low pH cleanse + soft toothbrush (mornings only), glutathione ampoule, moisturizer, sunscreen.","<b>PM:</b> cleanse by hand (no toothbrush), azelaic acid, wait 3 to 4 min, vitamin C mask (Numbuzin 5), moisturizer.","Let each layer dry 30 to 60 sec (dry to touch, not tacky).","Moroccan baths: <b>Wed + Thu nights only.</b> Dermaplaning: once, tonight."];
+  const drug=["Text the Repay contact first to buy time. 14 day window, start Aug 3.","Certo self test: <b>Mon</b> (doses ~8, 11, 2, test ~3), repeat <b>Tue</b>.","Water load Sun night, lighter Mon. Gatorade with doses, B12 for color, coffee is fine.","Background check form: <b>Tue</b> on the drive. Real test: <b>Wed, 9 to 2, Alexandria.</b>"];
+  const box=(title,bar,arr)=>`<div class="mini" style="--bar:${bar}"><h3>${title}</h3><ul>${arr.map(t=>`<li>${t}</li>`).join('')}</ul></div>`;
+  return `<div class="stack">${box("If this, then that","#7a3b52",cont)}<div class="two">${box("Daily skincare","#4d7d63",skin)}${box("Drug test anchors","#b8203c",drug)}</div></div>`;
+}
+let current=1;
+function show(i){current=i;const d=DAYS[i];[...nav.children].forEach((p,pi)=>p.classList.toggle('active',pi===i));let html;if(d.type==="overview")html=overviewPanel();else if(d.type==="extras")html=extrasPanel();else html=dayPanel(d,i);stage.innerHTML=`<div class="panel show">${html}</div>`;window.scrollTo({top:0,behavior:'smooth'});}
+stage.addEventListener('click',e=>{const li=e.target.closest('li.task');if(!li)return;const d=DAYS[current],set=state[d.key],ti=+li.dataset.ti;if(set.has(ti))set.delete(ti);else set.add(ti);saveState();const wasComplete=set.size===d.tasks.length;show(current);if(wasComplete)burst(d.acc,d.accSoft);});
+document.getElementById('reset').onclick=()=>{if(confirm('Clear every check off and start the week fresh?')){for(const k in state)delete state[k];try{localStorage.removeItem(LS_KEY);}catch(e){}show(current);}};
+show(1);
+
+/* confetti */
+const cv=document.getElementById('confetti'),cx=cv.getContext('2d');
+function size(){cv.width=innerWidth;cv.height=innerHeight;}size();addEventListener('resize',size);
+let parts=[],raf=null;
+function burst(a,b){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cols=[a,b,'#c08a3e','#ffffff'];for(let i=0;i<90;i++){parts.push({x:innerWidth/2,y:innerHeight/3,vx:(Math.random()-.5)*11,vy:Math.random()*-10-3,g:.28+Math.random()*.15,s:5+Math.random()*7,c:cols[i%cols.length],r:Math.random()*6,vr:(Math.random()-.5)*.4,life:0});}if(!raf)loop();}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.vy+=p.g;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.life++;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.globalAlpha=Math.max(0,1-p.life/120);cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore();});parts=parts.filter(p=>p.life<120&&p.y<cv.height+40);if(parts.length)raf=requestAnimationFrame(loop);else{raf=null;cx.clearRect(0,0,cv.width,cv.height);}}
+</script>
+</body>
+</html>
